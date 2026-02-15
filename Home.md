@@ -27,7 +27,14 @@
     <td><strong>Angel Daniel Garcia Santana</strong></td>
     <td><img src="https://github.com/ICM2610G1/JaveGo/raw/wiki/wiki_images/angel%20movil.jpeg" width="150"></td>
     <td>Estudiante de sexto semestre de Ingenieria de Sistemas en la Pontificia Universidad Javeriana, me gusta la infraestructura de ti, estoy en busca de aprender sobre la nube, seguridad y redes, programo en C++ y java. A parte de mis habilidades técnicas, me gusta tocar la guitarra y los videojuegos.</td>
-    <td>No</td>
+<td width="30%">
+      <ol>
+        <li>Diseño de lógica de negocio.</li>
+        <li>Modelado e implementación de lógica de negocio.</li>
+        <li>Integración entre frontend y backend.</li>
+        <li>Gestión de APIs.</li>
+      </ol>
+    
   </tr>
   <tr>
     <td><strong>Juliana Sofía Novoa Solano</strong></td>
