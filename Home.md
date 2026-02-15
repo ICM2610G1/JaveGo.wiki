@@ -41,7 +41,14 @@
         <li>Planeación del proyecto, definición de metas y enfoques.</li>
         <li>Frontend.</li>
       </ol>
+  <tr>
+    <td><strong>Laura Sofía Aponte Sánchez</strong></td>
+    <td><img src="https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/laura%20movil.jpeg" width="150"></td>
+    <td>Sí</td>
+    <td>No</td>
+  </tr>
 </table>
+
 
 ## Mockups de JaveGo
 
