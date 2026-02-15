@@ -26,13 +26,13 @@
   <tr>
     <td><strong>Angel Daniel Garcia Santana</strong></td>
     <td><img src="https://github.com/ICM2610G1/JaveGo/raw/wiki/wiki_images/angel%20movil.jpeg" width="150"></td>
-    <td>Sí</td>
+    <td>Estudiante de sexto semestre de Ingenieria de Sistemas en la Pontificia Universidad Javeriana, me gusta la infraestructura de ti, estoy en busca de aprender sobre la nube, seguridad y redes, programo en C++ y java. A parte de mis habilidades técnicas, me gusta tocar la guitarra y los videojuegos.</td>
     <td>No</td>
   </tr>
   <tr>
     <td><strong>Juliana Sofía Novoa Solano</strong></td>
     <td><img src="https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/juliana%20movil.jpeg" width="150"></td>
-    <td>Estudiante de sexto semestre en ingneriería de sistemas de la Universidad Javeriana, me gusta el diseño de aplicaciones, páginas web y la programación competitiva. Mi lenguaje favorito es C++. Me gusta la música, ir a conciertos y leer.
+    <td>Estudiante de sexto semestre en ingneriería de sistemas de la Universidad Javeriana, me gusta el diseño de aplicaciones, páginas web y la programación competitiva. Mi lenguaje favorito es C++. Me gusta la música, ir a conciertos, los videojuegos y leer.
    <td width="30%">
     <ol>
         <li>Líder del proyecto.</li>
