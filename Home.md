@@ -1,7 +1,8 @@
 # **Welcome to the JaveGo wiki!**
 
 ## Nuestro Equipo
-
+### Nombre del grupo: Orion
+### Nombre del proyecto: JaveGo
 <table>
   <tr>
     <th>Nombre</th>
@@ -28,4 +29,23 @@
     <td>Sí</td>
     <td>No</td>
   </tr>
+  <tr>
+    <td><strong>Juliana Sofía Novoa Solano</strong></td>
+    <td><img src="https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/juliana%20movil.jpeg" width="150"></td>
+    <td>Estudiante de sexto semestre en ingneriería de sistemas de la Universidad Javeriana, me gusta el diseño de aplicaciones, páginas web y la programación competitiva. Mi lenguaje favorito es C++. Me gusta la música, ir a conciertos y leer.
+   <td width="30%">
+    <ol>
+        <li>Líder del proyecto.</li>
+        <li>Desarrolladora de código y diagramas.</li>
+        <li>Diseño de mockups (interfaz visual).</li>
+        <li>Planeación del proyecto, definición de metas y enfoques.</li>
+        <li>Frontend.</li>
+      </ol>
 </table>
+
+## Mockups de JaveGo
+
+Accede a nuestros Mockups a través de los siguientes enlaces:
+
+1. Figma: [Mockups en Figma](https://www.figma.com/design/mwCtIu6FLTxqPQcEbLZEI2/Mockups-JaveGo?node-id=0-1&t=XTz750bMzOUpnPI9-1).
+2. PDF: [Mockups en PDF](https://drive.google.com/uc?export=download&id=1I2NKkMqizwTaPYy3ZWNUH6lXlHKPzEjB).
