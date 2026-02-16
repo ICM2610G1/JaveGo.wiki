@@ -84,3 +84,5 @@ Accede a nuestros Mockups a través de los siguientes enlaces:
 2. PDF: [Mockups en PDF](https://drive.google.com/uc?export=download&id=1I2NKkMqizwTaPYy3ZWNUH6lXlHKPzEjB).
 
 ## Diagrama de Casos de Uso
+
+![alt](https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/casosDeUso.jpg%20(1).jpeg)
