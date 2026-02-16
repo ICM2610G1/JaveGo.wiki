@@ -51,8 +51,13 @@
   <tr>
     <td><strong>Laura Sofía Aponte Sánchez</strong></td>
     <td><img src="https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/laura%20movil.jpeg" width="150"></td>
-    <td>Sí</td>
-    <td>No</td>
+    <td>Estudiante de sexto semestre de Ingenieria de Sistemas en la Pontificia Universidad Javeriana, me gusta la programacion de frontend, estoy en busca de aprender sobre la nube y la computacion visual, programo en C++ y java, además he adquirido habilidades en html, css y javascript. A parte de mis habilidades técnicas, me gusta videojuegos, leer, escuchar musica y hacer deporte.</td>
+    <td width="30%">
+    <ol>
+        <li>Desarrolladora Mobile.</li>
+        <li>Desarrolladora Backend.</li>
+        <li>Gestora del Proyecto.</li>
+      </ol>
   </tr>
 </table>
 
