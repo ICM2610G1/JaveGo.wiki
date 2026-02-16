@@ -59,7 +59,21 @@
         <li>Gestora del Proyecto.</li>
       </ol>
   </tr>
+<tr>
+    <td><strong>Samuel Eduardo Montealegre Quintero</strong></td>
+    <td><img src="https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/samuel%20movil.jpeg" width="150"></td>
+    <td>Estudiante de sexto semestre en ingneriería de sistemas de la
+Universidad Javeriana, soy entusiasta del desarrollo web y la inteligencia artificial, me gustan los videojuegos y la ciberseguridad. Manejo C++, Java y un poco de Python.</td>
+    <td width="30%">
+    <ol>
+        <li>Probar funcionalidades..</li>
+        <li>Detectar errores.</li>
+        <li>Validar que los requisitos se cumplan.</li>
+        <li>Hacer reportes de fallos.</li>
+      </ol>
+  </tr>
 </table>
+
 
 
 ## Mockups de JaveGo
@@ -68,3 +82,5 @@ Accede a nuestros Mockups a través de los siguientes enlaces:
 
 1. Figma: [Mockups en Figma](https://www.figma.com/design/mwCtIu6FLTxqPQcEbLZEI2/Mockups-JaveGo?node-id=0-1&t=XTz750bMzOUpnPI9-1).
 2. PDF: [Mockups en PDF](https://drive.google.com/uc?export=download&id=1I2NKkMqizwTaPYy3ZWNUH6lXlHKPzEjB).
+
+## Diagrama de Casos de Uso
