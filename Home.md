@@ -86,3 +86,7 @@ Accede a nuestros Mockups a través de los siguientes enlaces:
 ## Diagrama de Casos de Uso
 
 ![alt](https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/casosDeUso.jpg%20(1).jpeg)
+
+## Diagrama de Clases
+
+![alt](https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/diagrama%20de%20clases.jpeg)
