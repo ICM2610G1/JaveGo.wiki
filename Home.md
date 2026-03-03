@@ -80,7 +80,7 @@ Universidad Javeriana, soy entusiasta del desarrollo web y la inteligencia artif
 
 Accede a nuestros Mockups a través de los siguientes enlaces:
 
-1. Figma: [Mockups en Figma](https://www.figma.com/design/mwCtIu6FLTxqPQcEbLZEI2/Mockups-JaveGo?node-id=0-1&t=XTz750bMzOUpnPI9-1).
+1. Figma: [Mockups en Figma](https://www.figma.com/design/mwCtIu6FLTxqPQcEbLZEI2/Mockups-JaveGo?node-id=44-71&t=Do11weLalz99eW2T-1).
 2. PDF: [Mockups en PDF](https://drive.google.com/uc?export=download&id=1I2NKkMqizwTaPYy3ZWNUH6lXlHKPzEjB).
 
 ## Diagrama de Casos de Uso
