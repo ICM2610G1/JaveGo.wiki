@@ -65,4 +65,4 @@ Accede a nuestros Mockups a través de los siguientes enlaces:
 
 ## Diagrama de Clases
 
-![alt](https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/diagrama%20de%20clases.jpeg)
+![alt](https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/DiagramaClases.png)
