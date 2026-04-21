@@ -69,4 +69,4 @@ Accede a nuestros Mockups a través de los siguientes enlaces:
 
 ## Presentación
 
-![alt](https://github.com/ICM2610G1/JaveGo/JaveGo.pdf)
+![alt](https://github.com/ICM2610G1/JaveGo/blob/wiki/JaveGo.pdf)
