@@ -10,19 +10,7 @@
     <th>Biografía</th>
     <th>Rol</th>
   </tr>
-  <tr>
-    <td><strong>Andrés Felipe Diaz Torres</strong></td>
-    <td><img src="https://github.com/ICM2610G1/JaveGo/raw/wiki/wiki_images/andres%20movil.jpeg" width="150"></td>
-    <td width="40%">Estudiante de quinto semestre de ingeniería de sistemas en la Pontificia Universidad Javeriana. Manejo Inglés y Francés básico, entusiasta por especializarme en temas de nube y videojuegos. También manejo C++ y Java.</td>
-    <td width="30%">
-      <ol>
-        <li>Redacción y documentación técnica.</li>
-        <li>Análisis lógico y estructuración de sistemas.</li>
-        <li>Diseño de arquitectura conceptual.</li>
-        <li>Capacidad para ordenar y sintetizar información.</li>
-      </ol>
-    </td>
-  </tr>
+ 
   <tr>
     <td><strong>Angel Daniel Garcia Santana</strong></td>
     <td><img src="https://github.com/ICM2610G1/JaveGo/raw/wiki/wiki_images/angel%20movil.jpeg" width="150"></td>
@@ -59,19 +47,7 @@
         <li>Gestora del Proyecto.</li>
       </ol>
   </tr>
-<tr>
-    <td><strong>Samuel Eduardo Montealegre Quintero</strong></td>
-    <td><img src="https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/samuel%20movil.jpeg" width="150"></td>
-    <td>Estudiante de sexto semestre en ingneriería de sistemas de la
-Universidad Javeriana, soy entusiasta del desarrollo web y la inteligencia artificial, me gustan los videojuegos y la ciberseguridad. Manejo C++, Java y un poco de Python.</td>
-    <td width="30%">
-    <ol>
-        <li>Probar funcionalidades..</li>
-        <li>Detectar errores.</li>
-        <li>Validar que los requisitos se cumplan.</li>
-        <li>Hacer reportes de fallos.</li>
-      </ol>
-  </tr>
+
 </table>
 
 
@@ -80,8 +56,8 @@ Universidad Javeriana, soy entusiasta del desarrollo web y la inteligencia artif
 
 Accede a nuestros Mockups a través de los siguientes enlaces:
 
-1. Figma: [Mockups en Figma](https://www.figma.com/design/mwCtIu6FLTxqPQcEbLZEI2/Mockups-JaveGo?node-id=44-71&t=Do11weLalz99eW2T-1).
-2. PDF: [Mockups en PDF](https://drive.google.com/uc?export=download&id=1I2NKkMqizwTaPYy3ZWNUH6lXlHKPzEjB).
+1. Figma: [Mockups en Figma](https://www.figma.com/design/mwCtIu6FLTxqPQcEbLZEI2/Mockups-JaveGo?node-id=25-1040&t=wnZkMtXQGknfgCGL-1).
+
 
 ## Diagrama de Casos de Uso
 
