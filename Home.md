@@ -59,9 +59,9 @@ Accede a nuestros Mockups a través de los siguientes enlaces:
 1. Figma: [Mockups en Figma](https://www.figma.com/design/mwCtIu6FLTxqPQcEbLZEI2/Mockups-JaveGo?node-id=25-1040&t=wnZkMtXQGknfgCGL-1).
 
 
-## Diagrama de Casos de Uso
+## Historias de usuario
 
-![alt](https://github.com/ICM2610G1/JaveGo/blob/wiki/wiki_images/casosDeUso.jpg%20(1).jpeg)
+[Historias de Usuario](https://docs.google.com/spreadsheets/d/1Oi2VQayPOE9E66O1EWaiJKIfvRaB0OJPuSiFfrujWO4/edit?usp=sharing)
 
 ## Diagrama de Clases
 
